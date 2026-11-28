@@ -1,10 +1,10 @@
 # MediaGrabber NAS
 
-**Current beta / Aktuální beta: [0.1.0-beta.24](https://github.com/petrjones/MediaGrabber-NAS/releases/tag/v0.1.0-beta24).**
+**Current beta / Aktuální beta: [0.1.0-beta.25](https://github.com/petrjones/MediaGrabber-NAS/releases/tag/v0.1.0-beta25).**
 
 **Video and audio downloads, a persistent queue, and automatic YouTube monitoring for Synology NAS.**
 
-[Download and release notes](https://github.com/petrjones/MediaGrabber-NAS/releases) · [Česky](#česky) · [Windows edition](https://github.com/petrjones/MediaGrabber)
+[Download and release notes](https://github.com/petrjones/MediaGrabber-NAS/releases/tag/v0.1.0-beta25) · [Česky](#česky) · [Windows edition](https://github.com/petrjones/MediaGrabber)
 
 ## English
 
@@ -30,21 +30,21 @@ The current beta is available as an **SPK package for Synology DSM**. It is an i
 - Synology NAS with an **x86-64 processor**.
 - **DSM 7.2.2-72806 or newer**.
 - **Container Manager 20.10.23-1437 or newer**, installed and running.
-- Internet access to download the installer, check online sources and download media. The beta.24 SPK includes the prebuilt application image and runtime dependencies.
+- Internet access to download the installer, check online sources and download media. The beta.25 SPK includes the prebuilt application image and runtime dependencies.
 
-The developer confirms successful **beta.24 installation, application startup and a short-video download on DS1817+ with DSM 7.3.1 Update 1**. Other models, clean installation and installation without internet access have not yet been verified. This beta is intended for a trusted local network and one trusted administrator.
+Beta.24 was tested on **DS1817+ with DSM 7.3.1 Update 1** for installation, startup and a short download. Beta.25 passed local package and application checks and is awaiting a physical DSM upgrade test. Other models and clean installation remain unverified. This beta is intended for a trusted local network and one trusted administrator.
 
 ### Installation and updates
 
-1. Open the [beta.24 release](https://github.com/petrjones/MediaGrabber-NAS/releases/tag/v0.1.0-beta24) and download **`MediaGrabber-NAS-0.1.0-0024.spk`** from **Assets**. Its `.spk.sha256` file is provided for integrity verification. Source archives are separate downloads and are not required to install the application.
+1. Open the [beta.25 release](https://github.com/petrjones/MediaGrabber-NAS/releases/tag/v0.1.0-beta25) and download **`MediaGrabber-NAS-0.1.0-0025.spk`** from **Assets**.
 2. In DSM, choose **Package Center → Manual Install** and select the SPK intact.
 3. During first installation, choose an application password. The installer prepares the service account and the `MediaGrabber` shared folder automatically.
-4. **Beta.24 loads the prebuilt application image included in the SPK through Container Manager.** It does not build the image or download runtime dependencies during installation. Loading the image and starting the application may take several minutes.
+4. **Beta.25 loads the prebuilt application image included in the SPK through Container Manager.** It does not build the image or download runtime dependencies during installation. Loading the image and starting the application may take several minutes.
 5. Open MediaGrabber NAS from DSM. Direct access at `http://NAS_LAN_IP:8787` uses login name `admin` and the application password chosen during installation.
 
 **To update:** install a newer SPK as an update, without uninstalling the previous package. Settings, queue, history and media are retained. Close and reopen the application window after upgrading.
 
-The destination-folder picker currently shows Synology service directories such as `@eaDir`. Choose `/downloads` or a normal user subfolder. Hiding service directories is planned for a later update. Beta.24 fixes the beta.23 preload-image packaging error.
+In **Watched sources → Edit**, enable **Number new downloads** to continue the sequence in the destination folder. **Number existing files in folder** previews new names before you confirm. The folder picker hides Synology service directories such as `@eaDir`.
 
 ### Availability and support
 
@@ -86,21 +86,21 @@ Současná beta je dostupná jako **SPK balíček pro Synology DSM**. Jde o nez�
 - Synology s procesorem **x86-64**.
 - **DSM 7.2.2-72806 nebo novější**.
 - Nainstalovaný a spuštěný **Container Manager 20.10.23-1437 nebo novější**.
-- Připojení k internetu pro stažení instalátoru, sledování online zdrojů a stahování médií. SPK bety.24 obsahuje předem sestavený obraz aplikace i potřebné součásti.
+- Připojení k internetu pro stažení instalátoru, sledování online zdrojů a stahování médií. SPK bety.25 obsahuje předem sestavený obraz aplikace i potřebné součásti.
 
-Vývojář potvrzuje úspěšnou **instalaci bety.24, spuštění aplikace a stažení krátkého videa na DS1817+ s DSM 7.3.1 Update 1**. Ostatní modely, čistá instalace a instalace bez připojení k internetu zatím nejsou ověřené. Beta je určená pro důvěryhodnou místní síť a jednoho důvěryhodného správce.
+U bety.24 je na **DS1817+ s DSM 7.3.1 Update 1** potvrzená instalace, spuštění aplikace a stažení krátkého videa. U bety.25 prošly místní kontroly balíčku a aplikace. Aktualizaci ve skutečném DSM teprve ověříme. Ostatní modely a čistá instalace zatím nejsou ověřené. Beta je určená pro důvěryhodnou místní síť a jednoho důvěryhodného správce.
 
 ### Instalace a aktualizace
 
-1. Otevři [vydání beta.24](https://github.com/petrjones/MediaGrabber-NAS/releases/tag/v0.1.0-beta24) a v části **Assets** stáhni **`MediaGrabber-NAS-0.1.0-0024.spk`**. Odpovídající soubor `.spk.sha256` slouží ke kontrole integrity. Zdrojové archivy jsou samostatně a k instalaci aplikace je nepotřebuješ.
+1. Otevři [vydání beta.25](https://github.com/petrjones/MediaGrabber-NAS/releases/tag/v0.1.0-beta25) a v části **Assets** stáhni **`MediaGrabber-NAS-0.1.0-0025.spk`**.
 2. V DSM zvol **Centrum balíčků → Ruční instalace** a vyber celý SPK bez rozbalování.
 3. Při první instalaci si nastav heslo aplikace. Průvodce automaticky připraví účet služby a sdílenou složku `MediaGrabber`.
-4. **Beta.24 prostřednictvím Container Manageru načte předem sestavený obraz aplikace přibalený v SPK.** Při instalaci se obraz nesestavuje ani se nestahují jeho potřebné součásti. Načtení obrazu a spuštění aplikace může trvat několik minut.
+4. **Beta.25 prostřednictvím Container Manageru načte předem sestavený obraz aplikace přibalený v SPK.** Při instalaci se obraz nesestavuje ani se nestahují jeho potřebné součásti. Načtení obrazu a spuštění aplikace může trvat několik minut.
 5. Aplikaci otevři z prostředí DSM. Přímý přístup přes `http://IP_ADRESA_NASU:8787` používá jméno `admin` a heslo zvolené při instalaci.
 
 **Aktualizace:** novější SPK nainstaluj jako aktualizaci bez odinstalování předchozího balíčku. Nastavení, fronta, historie a média zůstanou zachované. Po aktualizaci zavři a znovu otevři okno aplikace.
 
-Výběr cílové složky zatím zobrazuje i servisní složky Synology, například `@eaDir`. Vyber `/downloads` nebo běžnou vlastní podsložku. Skrytí servisních složek je plánované do další aktualizace. Beta.24 opravuje chybné zabalení obrazu aplikace v betě.23.
+Na kartě **Sledované zdroje** otevři **Nastavení zdroje** a zapni **Číslovat nově stažené soubory**, pokud chceš navázat na číselnou řadu v cílové složce. Tlačítko **Dočíslovat soubory ve složce** ukáže nové názvy před potvrzením. Výběr složek skrývá servisní složky Synology jako `@eaDir`.
 
 ### Dostupnost a podpora
 
@@ -113,6 +113,6 @@ MediaGrabber NAS je zdarma. Dobrovolný příspěvek neodemyká žádné funkce 
 
 ## License / Licence
 
-The original NAS code is licensed under **GPL-3.0-or-later**; see [LICENSE](LICENSE), [COPYRIGHT](COPYRIGHT) and [third-party notices](THIRD-PARTY-NOTICES.md). The corresponding NAS application source/build archive is included in the SPK, downloadable from About, and attached to the [beta.24 release](https://github.com/petrjones/MediaGrabber-NAS/releases/tag/v0.1.0-beta24). The same release also includes a separate matching runtime-source archive for the components in its application image; neither source archive is required for installation. Third-party components retain their own licenses. The separate Windows edition keeps its existing licensing. See [PRIVACY.md](PRIVACY.md) for data handling and retention.
+The original NAS code is licensed under **GPL-3.0-or-later**. See [LICENSE](LICENSE), [COPYRIGHT](COPYRIGHT) and [third-party notices](THIRD-PARTY-NOTICES.md). The [beta.25 source archives](https://github.com/petrjones/MediaGrabber-NAS/releases/tag/v0.1.0-beta25-sources) contain the corresponding source for the NAS application and its bundled components. The SPK also includes the NAS application source archive, which you can download from **About**. Third-party components retain their own licenses. The separate Windows edition keeps its existing licensing. See [PRIVACY.md](PRIVACY.md) for data handling and retention.
 
-Původní NAS kód je pod **GPL-3.0-or-later**; viz [LICENSE](LICENSE), [COPYRIGHT](COPYRIGHT) a [licence použitých součástí](THIRD-PARTY-NOTICES.md). Odpovídající zdrojový archiv NAS aplikace včetně sestavení je přibalený v SPK, dostupný z okna O aplikaci a přiložený k [vydání beta.24](https://github.com/petrjones/MediaGrabber-NAS/releases/tag/v0.1.0-beta24). Totéž vydání obsahuje samostatný odpovídající archiv zdrojů součástí obrazu aplikace; k instalaci nepotřebuješ ani jeden ze zdrojových archivů. Použité součásti si ponechávají vlastní licence. Licence samostatné Windows verze se nemění. Zacházení s údaji a jejich uchování popisuje [PRIVACY.md](PRIVACY.md).
+Původní NAS kód je pod licencí **GPL-3.0-or-later**. Podrobnosti najdeš v [LICENSE](LICENSE), [COPYRIGHT](COPYRIGHT) a [licencích použitých součástí](THIRD-PARTY-NOTICES.md). [Zdrojové archivy bety.25](https://github.com/petrjones/MediaGrabber-NAS/releases/tag/v0.1.0-beta25-sources) obsahují odpovídající zdrojové kódy NAS aplikace i přibalených součástí. Zdrojový archiv samotné NAS aplikace je také v SPK a můžeš ho stáhnout z okna **O aplikaci**. Použité součásti si ponechávají vlastní licence. Samostatná verze pro Windows má vlastní licenci. Zacházení s údaji a jejich uchování popisuje [PRIVACY.md](PRIVACY.md).

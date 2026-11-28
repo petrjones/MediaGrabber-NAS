@@ -1,3 +1,9 @@
+## Build0025 / 0.1.0-beta.25 — 2026-11-25
+
+- Add optional numbering of new downloads per watched source. Continue after existing numbers in the destination folder and remember allocated numbers across restarts.
+- Add a preview and confirmation for numbering existing files. Keep numbered files intact and update download and history records when renaming.
+- Hide Synology service directories in the folder picker.
+
 ## Build0024 / 0.1.0-beta.24 — 2026-11-19
 
 - Correct the beta.23 preload bundle path: include image.tar.gz inside package.tgz so DSM installs it under the application target directory. The beta.23 image was valid but incorrectly placed in the outer SPK archive.
